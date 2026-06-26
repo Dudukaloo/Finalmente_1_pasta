@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nome": "PC GAMER CAPTAIN AMD Ryzen 7 7800X3D / 16GB DDR5 (2X8GB) / SSD 500GB NVME\"",
+    "preco":  6839.99,
+    "categoria": "PCs",
+    "imagem": "pc_gamer_montado.jpg",
+    "estoque": 15,
+    "descricao": "PC gamer potente."
+  },
+  {
+    "id": 2,
+    "nome": "Mouse sem fio Logitech G Pro Superlight",
+    "preco": 499.99,
+    "categoria": "Periféricos",
+    "imagem": "logitech G pro.jpg",
+    "estoque": 50,
+    "descricao": "Mouse bom para jogar."
+  },
+  {
+    "id": 3,
+    "nome": "Teclado Magnético Akko Tac 75%",
+    "preco": 349.99,
+    "categoria": "Periféricos",
+    "imagem": "teclado_magnetico_outra_foto.jpg",
+    "estoque": 30,
+    "descricao": "Teclado magnético gamer."
+  },
+  {
+    "id": 4,
+    "nome": "Monitor Samsung Odyssey G9 - 49 polegadas - 144hz",
+    "preco": 7667.67,
+    "categoria": "Monitor",
+    "imagem": "monitor_curvo.jpg",
+    "estoque": 25,
+    "descricao": "Monitor da Samsung curvo."
+  }
+]
