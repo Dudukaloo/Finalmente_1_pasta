@@ -9,9 +9,10 @@ async function carregarProdutos() {
     } catch (e) {
         
         produtos = [
-            {id: 1, nome: "Notebook Eco Pro", preco: 2899.90, categoria: "Notebooks"},
-            {id: 2, nome: "Mouse Sem Fio", preco: 89.90, categoria: "Acessórios"},
-            {id: 3, nome: "Teclado RGB", preco: 249.90, categoria: "Acessórios"}
+            {id: 1, imagem: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsmWzkagzZ7FAS7PyTG90bzxlI1s0FjPbC6bRnHQdMPl91CAQUhXzC94w&s=10", nome: "GTA 6 - Pré-venda", preco: 999999.99, categoria: "Jogos"},
+            {id: 2, imagem: "https://upload.wikimedia.org/wikipedia/pt/thumb/8/80/Grand_Theft_Auto_V_capa.png/250px-Grand_Theft_Auto_V_capa.png", nome: "GTA 5", preco: 149.99, categoria: "Jogos"},
+            {id: 3, imagem: "https://upload.wikimedia.org/wikipedia/pt/thumb/9/91/Grand_Theft_Auto_IV_capa.png/330px-Grand_Theft_Auto_IV_capa.png", nome: "GTA 4", preco: 99.99, categoria: "Jogos"},
+            {id: 4, imagem: "https://upload.wikimedia.org/wikipedia/pt/6/68/Grand_Theft_Auto_Vice_City_capa.png", nome: "GTA Vice City", preco: 67.99, categoria: "Jogos"}
         ];
     }
     renderizarProdutos(produtos);
@@ -25,8 +26,7 @@ function renderizarProdutos(lista) {
         const div = document.createElement('div');
         div.className = 'card bg-white border rounded-3xl overflow-hidden';
         div.innerHTML = `
-        <img src="${p.imagem}" alt="${p.nome}" class="h-48 w-full object-cover bg-slate-100">
-            <div class="h-48 color-button flex items-center justify-center text-7xl"></div>
+        <img src="${p.imagem}" alt="${p.nome}" class="h-100 w-full object-cover bg-slate-100">
             <div class="p-5">
                 <h3 class="font-semibold text-lg">${p.nome}</h3>
                 <p class="text-emerald-600">${p.categoria}</p>
