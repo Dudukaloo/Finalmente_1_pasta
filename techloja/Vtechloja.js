@@ -62,5 +62,4 @@ function mostrarCarrinho() {
     alert('Carrinho tem ' + carrinho.length + ' itens. (Expansão na próxima aula)');
 }
 
-// Inicializar
 carregarProdutos();
